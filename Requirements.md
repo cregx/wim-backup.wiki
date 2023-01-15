@@ -5,4 +5,4 @@ Important: The program shown is the Rufus program. This can be downloaded from t
 
 Of course, any other tool can be used to create the required bootable media.
 
-![create-boot-medium-w-rufus](https://user-images.githubusercontent.com/14788832/212532908-a2e10f69-1c33-44db-bf53-3f7b8eee9795.png)
+![create-boot-medium-with-rufus](https://user-images.githubusercontent.com/14788832/212533049-85742c07-b5ee-421f-a36b-72d59c47be9f.png)
