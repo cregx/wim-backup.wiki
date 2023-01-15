@@ -7,11 +7,9 @@ To do this, it is necessary to set the boot order for this medium accordingly in
 **Example**: On Fujitsu-based PCs the corresponding option can be found under Boot / Boot Priority Order. Either USB CD/DVD or USB HDD must be selected there.
 
 # Creating a backup
-
-The process of creating an image-based backup is shown in the following image:
-
-![make-backup-w-wim-backup](https://user-images.githubusercontent.com/14788832/212536955-c7cc06b3-139a-402f-a413-d726b52148a1.png)
+The process of creating an image-based backup is relatively simple and is illustrated in the figure below:
+![make-backup-with-wim-backup](https://user-images.githubusercontent.com/14788832/212536955-c7cc06b3-139a-402f-a413-d726b52148a1.png)
 
 # Restoring a backup
-
-Restoring an existing WIM-based backup can be seen in the following image:
+Restoring an existing WIM-based backup is relatively simple and can be seen in the following figure:
+![make-restore-with-wim-backup](https://user-images.githubusercontent.com/14788832/212537318-1d7be3a5-2fae-4bec-a35e-7b018e724bc7.png)
