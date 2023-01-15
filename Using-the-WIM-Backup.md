@@ -10,6 +10,8 @@ To do this, it is necessary to set the boot order for this medium accordingly in
 
 The process of creating an image-based backup is shown in the following image:
 
+![make-backup-w-wim-backup](https://user-images.githubusercontent.com/14788832/212536955-c7cc06b3-139a-402f-a413-d726b52148a1.png)
+
 # Restoring a backup
 
 Restoring an existing WIM-based backup can be seen in the following image:
