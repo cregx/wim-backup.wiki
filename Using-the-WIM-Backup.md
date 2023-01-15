@@ -13,3 +13,8 @@ The process of creating an image-based backup is relatively simple and is illust
 # Restoring a backup
 Restoring an existing WIM-based backup is relatively simple and can be seen in the following figure:
 ![make-restore-with-wim-backup](https://user-images.githubusercontent.com/14788832/212537318-1d7be3a5-2fae-4bec-a35e-7b018e724bc7.png)
+
+After the restore process is complete, you will receive a corresponding completion message. 
+> The Log button allows you to retrieve the logged data in case of an error.
+
+Now exit WIM-Backup by clicking on the X icon. This will cause the system to restart. Then remove the USB flash drive. The system should now boot regularly from the restored image.
