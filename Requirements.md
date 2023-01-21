@@ -1,6 +1,6 @@
 # Tested Windows versions
 
-## The following overview contains a list of Windows versions that have currently been tested with WIM-Backup.
+### The following overview contains a list of Windows versions that have currently been tested with WIM-Backup.
 
 > **Note**: These tests are a kind of **"Smoke Tests"** (backup/restore). The results were neither examined in detail nor observed over a longer period of time or otherwise subjected to in-depth evaluation tests. The results are therefore **without any guarantee**.
 
