@@ -8,7 +8,8 @@ To do this, it is necessary to set the boot order for this medium accordingly in
 
 # Creating a backup
 The process of creating an image-based backup is relatively simple and is illustrated in the figure below:
-![make-backup-with-wim-backup](https://user-images.githubusercontent.com/14788832/212536955-c7cc06b3-139a-402f-a413-d726b52148a1.png)
+![make-backup-with-wim-backup](https://user-images.githubusercontent.com/14788832/215312389-4d650849-bab1-4a49-ba61-0d18ee51f336.png)
+
 
 When the backup process is complete, you will receive a corresponding completion message. 
 
@@ -18,7 +19,7 @@ Now exit WIM-Backup by clicking on the X icon. This will cause the system to reb
 
 # Restoring a backup
 Restoring an existing WIM-based backup is relatively simple and can be seen in the following figure:
-![make-restore-with-wim-backup](https://user-images.githubusercontent.com/14788832/212537318-1d7be3a5-2fae-4bec-a35e-7b018e724bc7.png)
+![make-restore-with-wim-backup](https://user-images.githubusercontent.com/14788832/215312428-9756b62f-9ed3-4605-a838-c432a398e8ee.png)
 
 After the restore process is complete, you will receive a corresponding completion message. 
 > The Log button allows you to retrieve the logged data in case of an error.
