@@ -6,11 +6,13 @@ The following overview contains a list of Windows versions that have currently b
 
 > Please note the **Disclaimer** in the [README.md](https://github.com/cregx/wim-backup#readme)
 
-| Windows Version | Smoke Test | Notes |
-|---              |---	       |---    |
-| W10 1809        | passed     |       |
-| W10 21H2    	  | passed     |       |
-| Server 2019  	  | passed     |       |
+| Windows Version | Smoke Test | Notes                       |
+|---              |---	       |---                          |
+| W10 1809        | passed     | 12-2022                     |
+| W10 21H2    	  | passed     | 12-2022                     |
+| W11 22H2    	  | **open**       | First tests have started.   |
+| Server 2019  	  | passed     | 01-2023                     |
+| Server 2022  	  | **open**       | First tests have started.   |
 
 # Creating a Bootable Medium (Rufus)
 
