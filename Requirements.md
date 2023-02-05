@@ -10,7 +10,7 @@ The following overview contains a list of Windows versions that have currently b
 |---              |---	       |---                          |
 | W10 1809        | passed     | 12-2022                     |
 | W10 21H2    	  | passed     | 12-2022                     |
-| W11 22H2    	  | **open**       | First tests have started.   |
+| W11 22H2    	  | passed     | 02-2023                     |
 | Server 2019  	  | passed     | 01-2023                     |
 | Server 2022  	  | **open**       | First tests have started.   |
 
