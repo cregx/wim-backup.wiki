@@ -12,7 +12,7 @@ The following overview contains a list of Windows versions that have currently b
 | W10 21H2    	  | passed     | 12-2022                     |
 | W11 22H2    	  | passed     | 02-2023                     |
 | Server 2019  	  | passed     | 01-2023                     |
-| Server 2022  	  | **open**       | First tests have started.   |
+| Server 2022  	  | passed     | Applicable with some restrictions.   |
 
 # Creating a Bootable Medium (Rufus)
 
