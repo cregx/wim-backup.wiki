@@ -10,7 +10,6 @@ To do this, it is necessary to set the boot order for this medium accordingly in
 The process of creating an image-based backup is relatively simple and is illustrated in the figure below:
 ![make-backup-with-wim-backup](https://user-images.githubusercontent.com/14788832/215312389-4d650849-bab1-4a49-ba61-0d18ee51f336.png)
 
-
 When the backup process is complete, you will receive a corresponding completion message. 
 
 > You can use the Log button to call up the logged data in the event of an error.
@@ -36,7 +35,7 @@ To work around this limitation, do the following:
 
 1. Boot normally from your WinPE boot media, which automatically runs WIM backup **>= v.1.1.4**.
 
-2. Then click the **CMD** button in the GUI of WIM-Backup to start a command shell.
+2. Then click the **CMD** button in the UI of WIM-Backup to start a command shell.
 
 3. In the launched shell, type **diskpart**.
 
@@ -46,11 +45,11 @@ To work around this limitation, do the following:
 
 6. Type **detail dis**.
 
-7. Now select the volume to which you want to assign a drive letter: **sel vol 1**
+7. Now select the volume # to which you want to assign a drive letter: **sel vol 1**
 (A good reference point for identifying the correct data volume is, for example, the drive size or the label.)
 
 8. Type **assign letter=c**
-(This makes C the newly assigned drive letter for this volume.)
+(This makes C: the newly assigned drive letter for this volume.)
 
 9. After that, type **exit** and **close** the CMD and **click** the **Refresh button** in the WIM Backup UI. The drive you just assigned should appear in the ComboBox among the available drives.
 
