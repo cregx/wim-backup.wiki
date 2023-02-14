@@ -53,6 +53,8 @@ To work around this limitation, do the following:
 
 9. After that, type **exit** and **close** the CMD and **click** the **Refresh button** in the WIM Backup UI. The drive you just assigned should appear in the ComboBox among the available drives.
 
+![refresh-button-wimbckup-ui](https://user-images.githubusercontent.com/14788832/218819607-235a4d1b-e74d-4ff4-b192-e9b2d6d8332a.png)
+
 > You only need to make this setting once. The newly assigned drive letter is retained permanently, i.e. even after a reboot. Please note that may have a negative impact on the security of the server.
 
 
