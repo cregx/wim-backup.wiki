@@ -12,7 +12,7 @@ The following overview contains a list of Windows versions that have currently b
 | W10 21H2    	  | passed     | 12-2022                     |
 | W11 22H2    	  | passed     | 02-2023                     |
 | Server 2019  	  | passed     | 01-2023                     |
-| Server 2022  	  | passed     | Applicable with some restrictions.   |
+| Server 2022  	  | passed     | 02-2023 Applicable with some restrictions. For more details please click [here](https://github.com/cregx/wim-backup/wiki/Using-the-WIM-Backup#use-on-windows-server-2022-environment).  |
 
 # Creating a Bootable Medium (Rufus)
 
