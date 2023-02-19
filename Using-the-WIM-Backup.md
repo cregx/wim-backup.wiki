@@ -2,6 +2,8 @@
 
 If you have the prepared boot media - usually a USB stick - the following steps are required to create or restore an image of Windows.
 
+> How to create a bootable USB flash drive with the latest version of WIM-Backup can be found here: [README](https://github.com/cregx/wim-backup#how-to-use-wim-backup-step-by-step-instructions)
+
 To do this, it is necessary to set the boot order for this medium accordingly in the device **BIOS** of the affected computer, save it and boot from the inserted USB stick.
 
 **Example**: On Fujitsu-based PCs the corresponding option can be found under Boot / Boot Priority Order. Either USB CD/DVD or USB HDD must be selected there.
@@ -57,4 +59,54 @@ To work around this limitation, do the following:
 
 > You only need to make this setting once. The newly assigned drive letter is retained permanently, i.e. even after a reboot. Please note that may have a negative impact on the security of the server.
 
+# How to update/upgrade to a new release version?
 
+The following is a quick guide for upgrading to the latest version of WIM-Backup.
+
+> If you are preparing the WIM-Backup solution for the first time, you should read the step-by-step instructions in the [README](https://github.com/cregx/wim-backup#how-to-use-wim-backup-step-by-step-instructions) file instead of this short introduction.
+
+1. Start the **Deployment and Imaging Tools Environment** (CMD)with **administrative** privileges.
+
+2. Copy the **amd64** directory to a folder that **does not yet exist**, for example **C:\Temp\media**.
+
+```
+copype amd64 c:\Temp\media
+```
+
+3. Mount the **boot.wim** image from the previously copied **amd64** directory to the newly created **c:\temp\media\mount** directory.
+
+```
+dism /mount-image /imagefile:C:\Temp\media\media\sources\boot.wim /mountdir:C:\Temp\media\mount /index:1
+```
+
+4. Create the **Tools** folder in the **C:\Temp\media\mount** directory.
+
+```
+mkdir C:\Temp\media\mount\Tools
+```
+
+5. Copy the following release files into this folder:
+
+* **wimbckup.exe**
+* **action.bat**
+* **diskpart.txt**
+
+6. Copy the **winpkeshl.ini** file to **C:\Temp\media\mount\Windows\System32**.
+
+7. Unmount the boot.wim (from step 3).
+  
+> Do not forget to close all windows/files/applications that are open on the mounted directory. Otherwise, DISM will complain that it cannot complete the unmounting process.  
+
+```
+dism /unmount-image /mountdir:C:\Temp\media\mount /commit
+```
+
+8. Create the **WinPEMedia ISO file**.
+
+```
+cd ..
+cd "Windows Preinstallation Environment"
+MakeWinPEMedia.cmd /iso C:\Temp\media C:\temp\wim-backup-102.iso
+```
+
+9. Use **Rufus**, for example, to transfer the created ISO file to a **USB flash drive** from which you can boot and create a WIM-based backup or restore an existing one.
