@@ -23,3 +23,7 @@ Note: The program shown here is the Rufus program as an example. This can be dow
 > Of course, any other tool can be used to create the required bootable media, e.g. [Ventoy on GitHub](https://github.com/ventoy/Ventoy).
 
 ![create-boot-medium-with-rufus](https://user-images.githubusercontent.com/14788832/215313376-fb046994-8b6f-4ceb-87e8-83e0fb6b4e0a.png)
+
+# File System of the Target Drive
+
+For most scenarios, especially if you are storing a Windows operating system or larger files, the target drive should be formatted with NTFS (recommended). NTFS supports large files (greater than 4 GB), file compression, and other Windows-specific features such as permissions.
