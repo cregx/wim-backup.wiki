@@ -1,4 +1,4 @@
-# Welcome to the WIM-Backup wiki!
+# Welcome to the WIM-Backup Wiki!
 
 The following wiki pages contain information that might be of interest to you for setting up and using WIM-Backup.
 
