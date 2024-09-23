@@ -1,4 +1,4 @@
-# Tested Windows versions
+# Tested Windows Versions
 
 The following overview contains a list of Windows versions that have currently been tested with WIM-Backup.
 
